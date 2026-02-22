@@ -1,0 +1,338 @@
+/* styles.css */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f7ff;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            background-image: linear-gradient(to bottom right, #e6f2ff, #f0f7ff);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.8rem;
+        }
+
+        .subtitle {
+            color: #5d7790;
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .calculator-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .calculator-box {
+            flex: 1;
+            min-width: 350px;
+            max-width: 500px;
+            background-color: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 82, 204, 0.1);
+        }
+
+        .calculator-box h2 {
+            color: #2c3e50;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #eaeff5;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .calculator-box h2 i {
+            color: #3498db;
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .input-with-unit {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .input-with-unit input {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid #dbe4f0;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            transition: border-color 0.3s;
+        }
+
+        .input-with-unit input:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+
+        .unit {
+            position: absolute;
+            right: 15px;
+            color: #7f8c8d;
+            font-weight: 500;
+        }
+
+        .measurement-system {
+            display: flex;
+            margin-bottom: 25px;
+            border: 2px solid #dbe4f0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .measurement-system button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            background-color: #f8fafd;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .measurement-system button.active {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .measurement-system button:hover:not(.active) {
+            background-color: #eaf4ff;
+        }
+
+        .calculate-btn {
+            width: 100%;
+            padding: 18px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+
+        .calculate-btn:hover {
+            background-color: #2980b9;
+        }
+
+        .result-box {
+            flex: 1;
+            min-width: 350px;
+            max-width: 500px;
+            background-color: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 82, 204, 0.1);
+        }
+
+        .result-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #eaeff5;
+        }
+
+        .result-header h2 {
+            color: #2c3e50;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .result-header h2 i {
+            color: #3498db;
+        }
+
+        .reset-btn {
+            background-color: #f8fafd;
+            color: #7f8c8d;
+            border: 2px solid #dbe4f0;
+            border-radius: 8px;
+            padding: 8px 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .reset-btn:hover {
+            background-color: #eaf4ff;
+            color: #3498db;
+        }
+
+        .bmi-value {
+            text-align: center;
+            margin: 30px 0;
+            padding: 30px;
+            border-radius: 15px;
+            background-color: #f8fafd;
+        }
+
+        .bmi-number {
+            font-size: 4.5rem;
+            font-weight: 700;
+            color: #2c3e50;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .bmi-category {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .bmi-info {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+        }
+
+        .category-info {
+            margin-top: 30px;
+        }
+
+        .category-info h3 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .category-info h3 i {
+            color: #3498db;
+        }
+
+        .category-scale {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .category-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: 500;
+            transition: transform 0.2s;
+        }
+
+        .category-item:hover {
+            transform: translateX(5px);
+        }
+
+        .category-item.active {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            font-weight: 700;
+        }
+
+        .underweight {
+            background-color: #e8f4fc;
+            color: #3498db;
+            border-left: 5px solid #3498db;
+        }
+
+        .normal {
+            background-color: #e8f7ef;
+            color: #27ae60;
+            border-left: 5px solid #27ae60;
+        }
+
+        .overweight {
+            background-color: #fef9e7;
+            color: #f39c12;
+            border-left: 5px solid #f39c12;
+        }
+
+        .obese {
+            background-color: #fdedec;
+            color: #e74c3c;
+            border-left: 5px solid #e74c3c;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 40px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+            padding: 20px;
+            border-top: 1px solid #dbe4f0;
+        }
+
+        @media (max-width: 768px) {
+            .calculator-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .calculator-box, .result-box {
+                width: 100%;
+                max-width: 100%;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .bmi-number {
+                font-size: 3.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .calculator-box, .result-box {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .bmi-number {
+                font-size: 2.8rem;
+            }
+        }

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator - Body Mass Index</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>BMI Calculator</h1>
+            <p class="subtitle">Calculate your Body Mass Index to understand your weight category and potential health risks. BMI is a simple index of weight-for-height that is commonly used to classify underweight, normal weight, overweight, and obesity.</p>
+        </header>
+
+        <div class="calculator-container">
+            <div class="calculator-box">
+                <h2><i class="fas fa-calculator"></i> Calculate Your BMI</h2>
+                
+                <div class="measurement-system" id="measurementSystem">
+                    <button class="active" id="metricBtn">Metric (kg/cm)</button>
+                    <button id="imperialBtn">Imperial (lb/in)</button>
+                </div>
+                
+                <div id="metricInputs">
+                    <div class="input-group">
+                        <label for="heightCm">Height</label>
+                        <div class="input-with-unit">
+                            <input type="number" id="heightCm" placeholder="Enter your height" min="50" max="300" step="0.1">
+                            <span class="unit">cm</span>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="weightKg">Weight</label>
+                        <div class="input-with-unit">
+                            <input type="number" id="weightKg" placeholder="Enter your weight" min="10" max="300" step="0.1">
+                            <span class="unit">kg</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="imperialInputs" style="display: none;">
+                    <div class="input-group">
+                        <label for="heightFeet">Height</label>
+                        <div style="display: flex; gap: 15px;">
+                            <div class="input-with-unit" style="flex: 1;">
+                                <input type="number" id="heightFeet" placeholder="Feet" min="3" max="8" step="1">
+                                <span class="unit">ft</span>
+                            </div>
+                            <div class="input-with-unit" style="flex: 1;">
+                                <input type="number" id="heightInches" placeholder="Inches" min="0" max="11" step="1">
+                                <span class="unit">in</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="weightLbs">Weight</label>
+                        <div class="input-with-unit">
+                            <input type="number" id="weightLbs" placeholder="Enter your weight" min="50" max="600" step="0.1">
+                            <span class="unit">lbs</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="calculate-btn" id="calculateBtn">
+                    <i class="fas fa-calculator"></i> Calculate BMI
+                </button>
+            </div>
+            
+            <div class="result-box">
+                <div class="result-header">
+                    <h2><i class="fas fa-chart-line"></i> Your Result</h2>
+                    <button class="reset-btn" id="resetBtn">
+                        <i class="fas fa-redo"></i> Reset
+                    </button>
+                </div>
+                
+                <div class="bmi-value">
+                    <div class="bmi-number" id="bmiResult">--.--</div>
+                    <div class="bmi-category" id="bmiCategory">Enter your details</div>
+                    <div class="bmi-info" id="bmiInfo">Please provide your height and weight to calculate your BMI</div>
+                </div>
+                
+                <div class="category-info">
+                    <h3><i class="fas fa-info-circle"></i> BMI Categories</h3>
+                    <div class="category-scale">
+                        <div class="category-item underweight" id="underweightCat">
+                            <span>Underweight</span>
+                            <span>&lt; 18.5</span>
+                        </div>
+                        <div class="category-item normal" id="normalCat">
+                            <span>Normal weight</span>
+                            <span>18.5 – 24.9</span>
+                        </div>
+                        <div class="category-item overweight" id="overweightCat">
+                            <span>Overweight</span>
+                            <span>25 – 29.9</span>
+                        </div>
+                        <div class="category-item obese" id="obeseCat">
+                            <span>Obesity</span>
+                            <span>≥ 30</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-note">
+            <p><strong>Note:</strong> BMI is a useful measurement for most people over 18, but it is only an estimate and doesn't account for factors like muscle mass, bone density, and overall body composition. For a more comprehensive health assessment, please consult with a healthcare professional.</p>
+        </div>
+    </div>
+    <script src="BMI.js"></script>
+</body>
+</html>
